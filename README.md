@@ -26,7 +26,7 @@ follow my awesome kids!! ; <a href="https://github.com/Pixelbrickz">plant</a> �
 <img width="22" height="23" alt="08818d03" src="https://github.com/user-attachments/assets/01fd55a2-f507-4631-8936-2400b207a852" />
 
 <p align="center">
-<a href="https://github.com/W0RLDWIDEYAM4DA">evil brother</a> ⁠☆ <a 
+<a href="https://github.com/W0RLDWIDEYAM4DA">evil brother</a> ⁠☆  
 
 <p align="center">
 <img width="140" alt="imagem_2026-10-29_235344268" src="https://github.com/user-attachments/assets/1fd2b7da-ee89-4619-b844-1b49f9459a98" />
