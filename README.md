@@ -21,7 +21,7 @@
 
 <p align="center">
 <img width="20" height="20" alt="2d93c66c" src="https://github.com/user-attachments/assets/6a9b2467-7ca9-449f-8615-9676b92dea74" /> ;
-  <a href="https://t0kki.atabook.org">atabook</a> 
+  <a href="https://nanocola.atabook.org">atabook</a> 
 </p>
 
 <p align="center">
